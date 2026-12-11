@@ -1,0 +1,1 @@
+An interactive AI chatbot built using Python and Streamlit, powered by OpenAI's GPT models. Provides a simple, user-friendly conversational interface for answering questions and generating AI-powered responses.
